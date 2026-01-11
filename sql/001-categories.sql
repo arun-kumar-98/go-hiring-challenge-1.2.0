@@ -1,0 +1,6 @@
+CREATE TABLE categories (
+    id SERIAL PRIMARY KEY,
+    code VARCHAR(50) UNIQUE NOT NULL,
+    name VARCHAR(100) NOT NULL
+);
+ 
